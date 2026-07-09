@@ -1,0 +1,105 @@
+name: pulak_todo
+description: "Pulak To Do - Premium Offline Productivity App"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # State Management & DI
+  get: ^4.7.2
+
+  # Local Database (Hive - works on ALL platforms including Web)
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+
+  # Notifications (has web stubs)
+  flutter_local_notifications: ^18.0.1
+  timezone: ^0.9.4
+
+  # Audio
+  just_audio: ^0.9.46
+
+  # Permissions
+  permission_handler: ^11.4.0
+
+  # File paths
+  path_provider: ^2.1.5
+
+  # File Management
+  file_picker: ^8.3.7
+  share_plus: ^10.1.4
+
+  # Settings persistence
+  shared_preferences: ^2.3.4
+
+  # UI & Responsive
+  flutter_screenutil: ^5.9.3
+  google_fonts: ^6.2.1
+  flutter_animate: ^4.5.2
+  flutter_colorpicker: ^1.1.0
+  auto_size_text: ^3.0.0
+
+  # Calendar
+  table_calendar: ^3.1.2
+
+  # Charts
+  fl_chart: ^0.70.2
+
+  # Date & Time
+  intl: ^0.20.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+  # Hive code generation
+  hive_generator: ^2.0.1
+  build_runner: ^2.4.13
+
+  # App icon & splash
+  flutter_launcher_icons: ^0.14.3
+  flutter_native_splash: ^2.4.4
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/icons/
+    - assets/sounds/
+    - assets/images/
+    - assets/animations/
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/icons/app_icon.png"
+  min_sdk_android: 21
+  windows:
+    generate: true
+    image_path: "assets/icons/app_icon.png"
+    icon_size: 48
+  macos:
+    generate: true
+    image_path: "assets/icons/app_icon.png"
+  linux:
+    generate: true
+    image_path: "assets/icons/app_icon.png"
+
+flutter_native_splash:
+  color: "#1E1B4B"
+  image: assets/icons/app_icon.png
+  android: true
+  ios: true
+  web: true
+  windows: true
+  color_dark: "#0F0D2E"
+  image_dark: assets/icons/app_icon.png
